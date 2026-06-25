@@ -1,0 +1,27 @@
+REPORTE GENERAL DE EVALUACIONES
+--------------------------------------------
+Estudiante: Antonio Gonzalez
+Matricula: A001
+Curso: Programacion Orientada a Objetos
+Promedio: 91.00
+Estado: Aprobado
+--------------------------------------------
+Estudiante: Maria Lopez
+Matricula: A002
+Curso: Programacion Orientada a Objetos
+Promedio: 77.67
+Estado: Aprobado
+--------------------------------------------
+Estudiante: Carlos Perez
+Matricula: A003
+Curso: Bases de Datos Relacionales
+Promedio: 66.00
+Estado: Reprobado
+
+BUSQUEDA POR MATRICULA: A001
+--------------------------------------------
+Estudiante: Antonio Gonzalez
+Matricula: A001
+Curso: Programacion Orientada a Objetos
+Promedio: 91.00
+Estado: Aprobado
